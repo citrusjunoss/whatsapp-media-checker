@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-11-30T10:51:24.916Z",
+  "lastSyncedAt": "2026-12-07T10:49:09.531Z",
   "totalCount": 417,
   "sourceUrl": "https://developers.facebook.com/documentation/business-messaging/whatsapp/support/error-codes + https://developers.facebook.com/docs/graph-api/reference/whats-app-business-account/",
   "items": [
@@ -785,7 +785,7 @@
       "titleZh": "达到单用户营销模板消息推送上限",
       "detailsEn": "This message was not delivered to maintain healthy ecosystem engagement.",
       "detailsZh": "为保护生态体验，Meta 限制了向单个 WhatsApp 用户连续推送营销模板的频次。",
-      "solutionEn": "The marketing message was not delivered at this time to support a healthy messaging experience. Try sending at a later time. Retrying does not guarantee delivery.See [Per-user marketing template message limits](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits) for additional information.Starting March 2027, [131066](https://developers.facebook.com/documentation/business-messaging/whatsapp/support/error-codes#marketing-messages-api-for-whatsapp-error-codes) will be returned instead of 131049 when marketing messages are not delivered to a user due to template quality or, for max price templates, price. 131049 will continue to indicate that a message was not delivered to support a healthy messaging experience.",
+      "solutionEn": "The marketing message was not delivered at this time to support a healthy messaging experience. Try sending at a later time. Retrying does not guarantee delivery.If you do receive this error code and suspect it is due to the limit, wait at least 24 hours before resending the template message.See [Per-user marketing template message limits](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits) for additional information.Starting March 2027, [131066](https://developers.facebook.com/documentation/business-messaging/whatsapp/support/error-codes#marketing-messages-api-for-whatsapp-error-codes) will be returned instead of 131049 when marketing messages are not delivered to a user due to template quality or, for max price templates, price. 131049 will continue to indicate that a message was not delivered to support a healthy messaging experience.",
       "solutionZh": "请至少等待 24 小时后再向该用户重试发送营销模板，或改用实用通知型（Utility）模板。",
       "severity": "client_error",
       "httpStatus": 400,
